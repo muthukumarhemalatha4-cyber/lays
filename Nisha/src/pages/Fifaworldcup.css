@@ -1,0 +1,46 @@
+.qee{
+      background-image:url("../image/header-image_v3.jpg") ;
+      width: 100%;
+      height:700px;
+      padding-left: 40px;
+      background-size: cover; 
+}
+.qee1{
+    font-size:55px;
+    font-style: italic;
+    padding-left:100px;
+    color: rgb(236, 222, 16);
+    padding-top: 100px;
+}
+.qee2{
+    font-size: 20px;
+     color: aliceblue;
+     padding-left:100px;
+}
+.zee{
+    background-image:url("../image/field_v2.jpg") ;
+    width:100%;
+    height:1100px;
+     background-size: cover;  
+}
+.zee1{
+     color: rgb(236, 222, 16);
+    font-size:50px;
+    text-align: center;
+    padding-top:600px ;
+}
+.zee2{
+    color: aliceblue;
+    text-align: center;
+    font-size: 20px;
+}
+.zee3{
+    padding-left:620px ;
+    padding-top:60px;
+    color: aliceblue;
+}
+.zee4{
+    padding-top:20px;
+    text-align: center;
+     color: aliceblue;
+}

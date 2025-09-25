@@ -1,0 +1,24 @@
+.dod{
+    width:100%;
+    padding: 40px;
+      background-color: rgb(243, 243, 102);
+}
+
+
+
+
+
+
+.mom{
+    width:100%;
+    display:flex;
+    padding: 50px;
+    background-color: rgb(243, 243, 102);
+}
+.hema{
+    width:50%;
+}
+.hema2{
+    width:10%;
+    padding-right:150px;
+}

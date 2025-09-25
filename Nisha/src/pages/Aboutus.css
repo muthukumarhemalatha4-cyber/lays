@@ -1,0 +1,35 @@
+.wee{
+      background-image: url(../image/bg-aboutus.jpg);
+      width:100%;
+      background-size: cover;
+}
+.wee1{    
+    color:yellow;
+    font-style: italic;
+    padding-left:70px ;
+}
+
+.jee{
+    display:flex;
+    background-color:white;
+    width:90%;
+    margin-left:70px ;
+    font-size:20px;
+    padding-bottom:100px;
+     
+    
+}
+/* .jee1{
+    
+    padding-left:px ;
+    width:50% ;
+}
+.jee2{
+    width:50%;
+padding-right:170px;
+} */
+
+
+
+
+

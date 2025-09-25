@@ -1,0 +1,20 @@
+.hee1{
+    display: flex;
+    width:500px;
+    height:500px ;
+    padding-top:10px ;
+    padding-left:180px ;
+           
+       
+}
+.hee2{
+      display: flex;
+      width:450 px;
+      height:500px ;
+    padding-left:150px ;
+       
+}    
+.hemala{
+    padding:50px;
+    background-color: rgb(243, 243, 102);
+}
